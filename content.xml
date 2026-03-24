@@ -1,0 +1,1281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260324183921LKH5JU</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202603241839211OE68I</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SdA propuesta para el Alumnado</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>1 DAM - Sistemas informáticos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ignacio Javier Fernández Caamaño</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>SdA para el alumnado
+</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1774368005542</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>6589119b-8585-4fc5-bc2d-968c0bdf7449</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SdA: Linux</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SdA: Linux</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>SdA: Linux</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>6589119b-8585-4fc5-bc2d-968c0bdf7449</odePageId>
+      <odeBlockId>block-1774367653563-xk07o8pe1</odeBlockId>
+      <blockName>El mundo de Linux</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>6589119b-8585-4fc5-bc2d-968c0bdf7449</odePageId>
+          <odeBlockId>block-1774367653563-xk07o8pe1</odeBlockId>
+          <odeIdeviceId>idevice-1774367653561-y4s5eqobz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Linux IMG.jpg" title="Linux" width="1408" height="768" alt="Linux" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774367653561-y4s5eqobz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Linux IMG.jpg\" title=\"Linux\" width=\"1408\" height=\"768\" alt=\"Linux\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+  <odeParentPageId>6589119b-8585-4fc5-bc2d-968c0bdf7449</odeParentPageId>
+  <pageName>1. Que vamos a hacer?. Actividades</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Que vamos a hacer?. Actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Que vamos a hacer?. Actividades</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+      <odeBlockId>block-1774367809324-vay1xlmsg</odeBlockId>
+      <blockName>Introducción</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+          <odeBlockId>block-1774367809324-vay1xlmsg</odeBlockId>
+          <odeIdeviceId>idevice-1774367809321-9jzgtmfc3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Como parte del Módulo de Sistemas Informáticos, se propone varias actividadessobre los contenidos y competencias trabajados a lo largo de la formación.</p>
+<p>Durante el módulo, se han desarrollado habilidades en áreas como la administración de sistemas Linux, gestión de recursos, configuración de redes y mantenimiento de equipos y uso de comandos aplicadas a entornos informáticos reales. Con esta actividad se busca que analicéis y sinteticéis los conocimientos adquiridos durante dicho módulo, así como su aplicación práctica en vuestro trabajo.</p>
+<p>El objetivo es reforzar el aprendizaje mediante una revisión crítica del proceso formativo, identificando logros, dificultades y aspectos de mejora. Se espera que esta reflexión os permita no solamente consolidar los conceptos clave adquiridos, sino también valorar vuestra evolución en el ámbito de los sistemas informáticos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774367809321-9jzgtmfc3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Como parte del Módulo de Sistemas Informáticos, se propone varias actividadessobre los contenidos y competencias trabajados a lo largo de la formación.</p>\n<p>Durante el módulo, se han desarrollado habilidades en áreas como la administración de sistemas Linux, gestión de recursos, configuración de redes y mantenimiento de equipos y uso de comandos aplicadas a entornos informáticos reales. Con esta actividad se busca que analicéis y sinteticéis los conocimientos adquiridos durante dicho módulo, así como su aplicación práctica en vuestro trabajo.</p>\n<p>El objetivo es reforzar el aprendizaje mediante una revisión crítica del proceso formativo, identificando logros, dificultades y aspectos de mejora. Se espera que esta reflexión os permita no solamente consolidar los conceptos clave adquiridos, sino también valorar vuestra evolución en el ámbito de los sistemas informáticos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+      <odeBlockId>block-1774368558478-t15m7jwco</odeBlockId>
+      <blockName>Sesión 1: Introducción a Linux ¿Qué es Linux?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+          <odeBlockId>block-1774368558478-t15m7jwco</odeBlockId>
+          <odeIdeviceId>idevice-1774368558475-0danrjpkn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A lo largo de esta actividad se analizará y trabajara alrededor de los siguientes conceptos:</p>
+<ul>
+<li>Diferencias con otros sistemas operativos</li>
+<li>Distribuciones más comunes</li>
+</ul>
+<p>El producto o entregable para esta actividad será un documento resumen que se subirá a la plataforma formativa de aulasvirtuales del módulo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774368558475-0danrjpkn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A lo largo de esta actividad se analizará y trabajara alrededor de los siguientes conceptos:</p>\n<ul>\n<li>Diferencias con otros sistemas operativos</li>\n<li>Distribuciones más comunes</li>\n</ul>\n<p>El producto o entregable para esta actividad será un documento resumen que se subirá a la plataforma formativa de aulasvirtuales del módulo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+      <odeBlockId>block-1774368785878-wqt0784cx</odeBlockId>
+      <blockName>Sesión 2: Instalación y entorno</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+          <odeBlockId>block-1774368785878-wqt0784cx</odeBlockId>
+          <odeIdeviceId>idevice-1774368785875-1tm7s8k1s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta actividad se desarrollará alrededor de todos los elementos relacionados con Linux. Para ello pasaremos por las siguientes etapas.</p>
+<ul>
+<li>Entorno gráfico vs terminal</li>
+<li>Estructura básica del sistema de archivos</li>
+<li>Actividad práctica guiada</li>
+</ul>
+<p>Como entregable de esta actividad, se realizará el correspondiente informe de instalación que encontrareis en el propio aulavirtual.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774368785875-1tm7s8k1s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta actividad se desarrollará alrededor de todos los elementos relacionados con Linux. Para ello pasaremos por las siguientes etapas.</p>\n<ul>\n<li>Entorno gráfico vs terminal</li>\n<li>Estructura básica del sistema de archivos</li>\n<li>Actividad práctica guiada</li>\n</ul>\n<p>Como entregable de esta actividad, se realizará el correspondiente informe de instalación que encontrareis en el propio aulavirtual.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+      <odeBlockId>block-1774368966292-3md4zfbeb</odeBlockId>
+      <blockName>Sesión 3: Comandos básicos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+          <odeBlockId>block-1774368966292-3md4zfbeb</odeBlockId>
+          <odeIdeviceId>idevice-1774368966290-5ui2m87o2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>De la misma forma que en Windows utilizamos comandos con el fin de gestionar el sistema operativo, desde Linux profundizaremos mucho mas en esta idea. Para ello, trataremos los siguientes elementos sobre los comandos básicos que los acompañan.</p>
+<ul>
+<li>Navegación (cd, ls, pwd)</li>
+<li>Gestión de archivos (cp, mv, rm)</li>
+</ul>
+<p>Como entregable, se realizara un informe que incluya el desarrollo de las propias actividades de comandos relacionadas en el aulavirtual.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774368966290-5ui2m87o2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>De la misma forma que en Windows utilizamos comandos con el fin de gestionar el sistema operativo, desde Linux profundizaremos mucho mas en esta idea. Para ello, trataremos los siguientes elementos sobre los comandos básicos que los acompañan.</p>\n<ul>\n<li>Navegación (cd, ls, pwd)</li>\n<li>Gestión de archivos (cp, mv, rm)</li>\n</ul>\n<p>Como entregable, se realizara un informe que incluya el desarrollo de las propias actividades de comandos relacionadas en el aulavirtual.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+      <odeBlockId>block-1774369144253-30lbqexwx</odeBlockId>
+      <blockName>Sesión 4: Usuarios y permisos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+          <odeBlockId>block-1774369144253-30lbqexwx</odeBlockId>
+          <odeIdeviceId>idevice-1774369144250-gxi2m4e4c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Como buenos administradores de Linux, en esta sesión aprenderemos lo básico para poder operar con permisos y usuarios, de forma que podemos crear roles conforme el perfil del usuario del sistema. Para ello, trabajaremos sobre los siguientes elementos:<br /></p>
+<ul>
+<li>Tipos de usuarios</li>
+<li>Permisos (chmod, chown)</li>
+</ul>
+<p><br /></p>
+<p>Como entregable, deberéis resolver las actividades propuestas en el aulavirtual de similar manera a como lo hicisteis en la actividad anterior. También realizaremos el juego relacionado en esta SdA del Rosco.<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774369144250-gxi2m4e4c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Como buenos administradores de Linux, en esta sesión aprenderemos lo básico para poder operar con permisos y usuarios, de forma que podemos crear roles conforme el perfil del usuario del sistema. Para ello, trabajaremos sobre los siguientes elementos:<br /></p>\n<ul>\n<li>Tipos de usuarios</li>\n<li>Permisos (chmod, chown)</li>\n</ul>\n<p><br /></p>\n<p>Como entregable, deberéis resolver las actividades propuestas en el aulavirtual de similar manera a como lo hicisteis en la actividad anterior. También realizaremos el juego relacionado en esta SdA del Rosco.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+      <odeBlockId>block-1774368057784-01b6h7c6z</odeBlockId>
+      <blockName>Sesión 5: Desarrollo de productos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+          <odeBlockId>block-1774368057784-01b6h7c6z</odeBlockId>
+          <odeIdeviceId>idevice-1774368057783-wpjxhz2ro</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el marco de esta actividad, se crearán</p>
+<p>Una <strong>infografía colaborativa</strong>, mediante puesta en común, que sintetice los conceptos clave aprendidos relacionados con Linux.</p>
+<p>Y una de entre las 2 siguientes actividades a vuestra elección:</p>
+<ul>
+<li>Un <strong>podcast</strong>, donde cada grupo explicará el uso de Linux sobre todo en relación con el uso de comandos.</li>
+<li>Un <strong>vídeo </strong>en el que explicará creación de un vídeo explicativo o tutorial sobre aspectos básicos de Linux (por ejemplo, uso de comandos o gestión de archivos), con una duración aproximada de 3 a 5 minutos.<br /></li>
+</ul>
+<p>Ambas actividades se preparán de forma individual y dentro de los grupos de proyecto de cada videojuego, pero sus productos finales se crearán en gran grupo y dirigidos por el docente. Por tanto, la propia participación en las actividades se considera necesaria y suficiente para su realización. Una vez realizadas, será el docente el que publique los productos obtenidos en el Teams del módulo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774368057783-wpjxhz2ro","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el marco de esta actividad, se crearán</p>\n<p>Una <strong>infografía colaborativa</strong>, mediante puesta en común, que sintetice los conceptos clave aprendidos relacionados con Linux.</p>\n<p>Y una de entre las 2 siguientes actividades a vuestra elección:</p>\n<ul>\n<li>Un <strong>podcast</strong>, donde cada grupo explicará el uso de Linux sobre todo en relación con el uso de comandos.</li>\n<li>Un <strong>vídeo </strong>en el que explicará creación de un vídeo explicativo o tutorial sobre aspectos básicos de Linux (por ejemplo, uso de comandos o gestión de archivos), con una duración aproximada de 3 a 5 minutos.<br /></li>\n</ul>\n<p>Ambas actividades se preparán de forma individual y dentro de los grupos de proyecto de cada videojuego, pero sus productos finales se crearán en gran grupo y dirigidos por el docente. Por tanto, la propia participación en las actividades se considera necesaria y suficiente para su realización. Una vez realizadas, será el docente el que publique los productos obtenidos en el Teams del módulo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+      <odeBlockId>block-1774369393876-g7y605z5k</odeBlockId>
+      <blockName>Sesión 6: Presentación y evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>6</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774367774863-x4hxrajnu</odePageId>
+          <odeBlockId>block-1774369393876-g7y605z5k</odeBlockId>
+          <odeIdeviceId>idevice-1774369393874-l4g5k1ksv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Con el fin de poder evaluar esta unidad de trabajo, debereis realizar las siguientes tareas:</p>
+<p>Exponer los productos creados en cada una de las sesiones.</p>
+<p>Realizar una evaluación entre iguales haciendo uso de las plantillas proporcionadas por el profesorado</p>
+<p>Incluir una reflexión final de lo aprendido en esta unidad de trabajo </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774369393874-l4g5k1ksv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Con el fin de poder evaluar esta unidad de trabajo, debereis realizar las siguientes tareas:</p>\n<p>Exponer los productos creados en cada una de las sesiones.</p>\n<p>Realizar una evaluación entre iguales haciendo uso de las plantillas proporcionadas por el profesorado</p>\n<p>Incluir una reflexión final de lo aprendido en esta unidad de trabajo </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774369631148-otqqregto</odePageId>
+  <odeParentPageId>6589119b-8585-4fc5-bc2d-968c0bdf7449</odeParentPageId>
+  <pageName>2. Como lo vamos a hacer?. Resumen Sesión 5</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Como lo vamos a hacer?. Resumen Sesión 5</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. Como lo vamos a hacer?. Resumen Sesión 5</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774369631148-otqqregto</odePageId>
+      <odeBlockId>block-1774369634421-bwlycvshv</odeBlockId>
+      <blockName>Sesiones 1 a 4</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774369631148-otqqregto</odePageId>
+          <odeBlockId>block-1774369634421-bwlycvshv</odeBlockId>
+          <odeIdeviceId>idevice-1774369634418-g1wdviagp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Los entregables incluidos en las primeras 4 sesiones nos hacen trabajar sobre los contenidos teórico-prácticos de Linux y se entregarán a través de la plataforma educativa aulasvirtuales con el fin de comprobar la adquisición de los resultados de aprendizaje relacionados con esta actividad. </p>
+<p>Como entrega adicional, deberéis completar el juego del rosco creado para esta actividad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774369634418-g1wdviagp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Los entregables incluidos en las primeras 4 sesiones nos hacen trabajar sobre los contenidos teórico-prácticos de Linux y se entregarán a través de la plataforma educativa aulasvirtuales con el fin de comprobar la adquisición de los resultados de aprendizaje relacionados con esta actividad. </p>\n<p>Como entrega adicional, deberéis completar el juego del rosco creado para esta actividad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774369631148-otqqregto</odePageId>
+      <odeBlockId>block-1774369777284-01hqe3tv1</odeBlockId>
+      <blockName>Sesión 5: Infografía</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774369631148-otqqregto</odePageId>
+          <odeBlockId>block-1774369777284-01hqe3tv1</odeBlockId>
+          <odeIdeviceId>idevice-1774369777282-8f1s70k1k</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta <strong>infografía </strong>resume nuestro proceso de trabajo relacionado con Linux: desde la configuración inicial de su entorno, pasando por hitos en la administración del sistema y logros técnicos, hasta las tareas pendientes y reflexiones finales. El objetivo final trata de capturar la evolución en el aprendizaje y manejo de sistemas basados en Linux.</p>
+<p>Esta actividad se debe resolver en una media sesión (una hora).</p>
+<p>Destinaremos los primeros 30 minutos a recopilar los elementos que consideremos más representativos de nuestro trabajo con sistemas Linux, como configuraciones realizadas, comandos utilizados, scripts, así como referencias y descripciones que detallen los procesos de administración del sistema.</p>
+<p>Tras ello, durante la siguiente media hora, entre todos crearemos una <strong>infografía en Canva</strong> donde se plasmen estos elementos.</p>
+<p>Buscaremos dotar a dicha infografía de claridad técnica y detalle, puesto que posteriormente se ubicará en el aula donde futuros cursos impartirán este mismo módulo de sistemas informáticos.</p>
+<p>Para finalizar, durante la última media hora revisaremos de forma colectiva la infografía realizada, así como el contenido del podcast, a modo de resumen final del módulo.</p>
+<p>La infografía se realizará usando como modelo base la siguiente ilustración, que es una adaptación de una plantilla de Canva:<br /><a href="https://www.canva.com/design/DAHE4DO2F1w/2v-dpqjERQvwkBfZ9e75IA/edit?utm_content=DAHE4DO2F1w&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton"></a></p>
+<p><img src="{{context_path}}/content/resources/Infografia.jpg" title="Resumen infografia" width="369" height="846" alt="Infografia" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><a href="https://www.canva.com/design/DAHE4DO2F1w/2v-dpqjERQvwkBfZ9e75IA/edit?utm_content=DAHE4DO2F1w&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton">https://www.canva.com/design/DAHE4DO2F1w/2v-dpqjERQvwkBfZ9e75IA/edit?utm_content=DAHE4DO2F1w&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton</a><br /></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774369777282-8f1s70k1k","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta <strong>infografía </strong>resume nuestro proceso de trabajo relacionado con Linux: desde la configuración inicial de su entorno, pasando por hitos en la administración del sistema y logros técnicos, hasta las tareas pendientes y reflexiones finales. El objetivo final trata de capturar la evolución en el aprendizaje y manejo de sistemas basados en Linux.</p>\n<p>Esta actividad se debe resolver en una media sesión (una hora).</p>\n<p>Destinaremos los primeros 30 minutos a recopilar los elementos que consideremos más representativos de nuestro trabajo con sistemas Linux, como configuraciones realizadas, comandos utilizados, scripts, así como referencias y descripciones que detallen los procesos de administración del sistema.</p>\n<p>Tras ello, durante la siguiente media hora, entre todos crearemos una <strong>infografía en Canva</strong> donde se plasmen estos elementos.</p>\n<p>Buscaremos dotar a dicha infografía de claridad técnica y detalle, puesto que posteriormente se ubicará en el aula donde futuros cursos impartirán este mismo módulo de sistemas informáticos.</p>\n<p>Para finalizar, durante la última media hora revisaremos de forma colectiva la infografía realizada, así como el contenido del podcast, a modo de resumen final del módulo.</p>\n<p>La infografía se realizará usando como modelo base la siguiente ilustración, que es una adaptación de una plantilla de Canva:<br /><a href=\"https://www.canva.com/design/DAHE4DO2F1w/2v-dpqjERQvwkBfZ9e75IA/edit?utm_content=DAHE4DO2F1w&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton\"></a></p>\n<p><img src=\"{{context_path}}/content/resources/Infografia.jpg\" title=\"Resumen infografia\" width=\"369\" height=\"846\" alt=\"Infografia\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><a href=\"https://www.canva.com/design/DAHE4DO2F1w/2v-dpqjERQvwkBfZ9e75IA/edit?utm_content=DAHE4DO2F1w&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton\">https://www.canva.com/design/DAHE4DO2F1w/2v-dpqjERQvwkBfZ9e75IA/edit?utm_content=DAHE4DO2F1w&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton</a><br /></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774369631148-otqqregto</odePageId>
+      <odeBlockId>block-1774371171277-0zzmajwqb</odeBlockId>
+      <blockName>Sesión 5: Podcast</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774369631148-otqqregto</odePageId>
+          <odeBlockId>block-1774371171277-0zzmajwqb</odeBlockId>
+          <odeIdeviceId>idevice-1774371171276-057pcv26j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para la realización del podcast dedicaremos una sesión, la cual dividiremos en dos mitades.</p>
+<p>Durante la primera parte de la sesión (30 minutos), dispondréis de tiempo para preparar vuestras intervenciones siguiendo el guion proporcionado. Si lo consideráis necesario, también podréis sugerir modificaciones o mejoras al mismo. Recordad que el objetivo es que lleguéis al debate con las ideas claras, pero manteniendo un tono fluido y espontáneo. Por tanto, evitad memorizar respuestas textuales o leer directamente durante la grabación.</p>
+<p>Durante la segunda mitad (30 minutos), comenzaremos la grabación del podcast partiendo del siguiente guión:</p>
+<p><br /></p>
+<p><br /></p>
+<p><strong>GUIÓN DEL PODCAST</strong></p>
+<p><strong>1. Presentación de los equipos</strong></p>
+<p>Presentaciones grupales y descripción del entorno Linux trabajado en una frase<br />¿Motivaciones para usar Linux y qué distribuciones o referencias os inspiraron?<br /></p>
+<p><strong>2. El proceso de trabajo: de la instalación a la configuración</strong></p>
+<p>¿Cómo comenzasteis la instalación del sistema? ¿Fue un proceso colaborativo o individual?<br />¿Cuál fue el mayor desafío al configurar el sistema (usuarios, permisos, red, etc.)?</p>
+<p><br /><strong>3. Viabilidad y adaptaciones</strong></p>
+<p>¿Tuvisteis que cambiar alguna configuración o planteamiento por problemas técnicos o falta de tiempo? ¿Cuáles?<br />¿Cómo priorizasteis las tareas (instalación, comandos básicos, servicios, scripts, etc.)?<br />¿Qué herramientas o comandos os resultaron más complejos o más sencillos de utilizar?<br /></p>
+<p><strong>4. Administración final del sistema</strong></p>
+<p>¿Qué parte del sistema os llevó más tiempo ajustar o mantener estable?<br />¿Cómo gestionasteis aspectos como la seguridad, los permisos o la automatización de tareas?</p>
+<p><br /><strong>5. Lecciones aprendidas y consejos</strong></p>
+<p>Si volvierais a empezar, ¿qué haríais diferente en la instalación o configuración del sistema?<br />¿Qué consejo daríais a otros alumnos que empiezan con Linux en este módulo?<br />¿Qué comando, herramienta o concepto os resultó más útil durante el proceso?</p>
+<p><br /><strong>6. Cierre</strong></p>
+<p>Agradecimientos y reflexión final sobre el aprendizaje en sistemas Linux<br />¿Dónde pueden consultar vuestra documentación, apuntes o scripts realizados?<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774371171276-057pcv26j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para la realización del podcast dedicaremos una sesión, la cual dividiremos en dos mitades.</p>\n<p>Durante la primera parte de la sesión (30 minutos), dispondréis de tiempo para preparar vuestras intervenciones siguiendo el guion proporcionado. Si lo consideráis necesario, también podréis sugerir modificaciones o mejoras al mismo. Recordad que el objetivo es que lleguéis al debate con las ideas claras, pero manteniendo un tono fluido y espontáneo. Por tanto, evitad memorizar respuestas textuales o leer directamente durante la grabación.</p>\n<p>Durante la segunda mitad (30 minutos), comenzaremos la grabación del podcast partiendo del siguiente guión:</p>\n<p><br /></p>\n<p><br /></p>\n<p><strong>GUIÓN DEL PODCAST</strong></p>\n<p><strong>1. Presentación de los equipos</strong></p>\n<p>Presentaciones grupales y descripción del entorno Linux trabajado en una frase<br />¿Motivaciones para usar Linux y qué distribuciones o referencias os inspiraron?<br /></p>\n<p><strong>2. El proceso de trabajo: de la instalación a la configuración</strong></p>\n<p>¿Cómo comenzasteis la instalación del sistema? ¿Fue un proceso colaborativo o individual?<br />¿Cuál fue el mayor desafío al configurar el sistema (usuarios, permisos, red, etc.)?</p>\n<p><br /><strong>3. Viabilidad y adaptaciones</strong></p>\n<p>¿Tuvisteis que cambiar alguna configuración o planteamiento por problemas técnicos o falta de tiempo? ¿Cuáles?<br />¿Cómo priorizasteis las tareas (instalación, comandos básicos, servicios, scripts, etc.)?<br />¿Qué herramientas o comandos os resultaron más complejos o más sencillos de utilizar?<br /></p>\n<p><strong>4. Administración final del sistema</strong></p>\n<p>¿Qué parte del sistema os llevó más tiempo ajustar o mantener estable?<br />¿Cómo gestionasteis aspectos como la seguridad, los permisos o la automatización de tareas?</p>\n<p><br /><strong>5. Lecciones aprendidas y consejos</strong></p>\n<p>Si volvierais a empezar, ¿qué haríais diferente en la instalación o configuración del sistema?<br />¿Qué consejo daríais a otros alumnos que empiezan con Linux en este módulo?<br />¿Qué comando, herramienta o concepto os resultó más útil durante el proceso?</p>\n<p><br /><strong>6. Cierre</strong></p>\n<p>Agradecimientos y reflexión final sobre el aprendizaje en sistemas Linux<br />¿Dónde pueden consultar vuestra documentación, apuntes o scripts realizados?<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774369631148-otqqregto</odePageId>
+      <odeBlockId>block-1774371777855-z1h0cclhy</odeBlockId>
+      <blockName>Sesión 5: Video</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774369631148-otqqregto</odePageId>
+          <odeBlockId>block-1774371777855-z1h0cclhy</odeBlockId>
+          <odeIdeviceId>idevice-1774371777849-mdkz1yjb9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para la realización del vídeo dedicaremos una sesión, la cual dividiremos en dos mitades.</p>
+<p>Durante la primera parte de la sesión (30 minutos), dispondréis de tiempo para preparar el contenido del vídeo siguiendo una estructura base. Podréis organizar las ideas, definir qué partes va a explicar cada integrante y decidir el enfoque del vídeo. Si lo consideráis necesario, también podréis proponer mejoras o cambios en la estructura. El objetivo es que tengáis claro qué vais a comunicar, manteniendo un tono natural y dinámico, evitando leer directamente o memorizar en exceso.</p>
+<p>Durante la segunda mitad (30 minutos), comenzaremos la grabación y edición del vídeo, utilizando herramientas accesibles que ya conocéis de otra etapa educativa, como OBS, CapCut o iMovie.</p>
+<p><strong>GUIÓN DEL VÍDEO</strong></p>
+<p><strong>1. Presentación</strong></p>
+<p>Presentación del grupo<br />Explicación breve del objetivo del vídeo (mostrar el trabajo realizado con sistemas Linux)</p>
+<p><br /><strong>2. Introducción al entorno</strong></p>
+<p>¿Qué distribución de Linux habéis utilizado?<br />¿Para qué sirve y en qué contexto se usa?</p>
+<p><strong>3. Proceso de trabajo</strong></p>
+<p>Explicación breve de la instalación del sistema<br />Configuraciones básicas realizadas (usuarios, permisos, red, etc.)<br />Herramientas o comandos más importantes utilizados</p>
+<p><strong>4. Demostración práctica</strong></p>
+<p>Mostrar en pantalla algunas acciones: uso de la terminal, gestión de archivos, ejecución de comandos, etc.<br />Explicar paso a paso lo que se está haciendo</p>
+<p><strong>5. Dificultades y soluciones</strong></p>
+<p>Problemas encontrados durante la instalación o uso del sistema<br />Cómo los resolvisteis</p>
+<p><strong>6. Conclusiones</strong></p>
+<p>Qué habéis aprendido sobre Linux<br />Qué os ha resultado más útil o interesante</p>
+<p><strong>7. Cierre</strong></p>
+<p>Despedida<br />Créditos (miembros del grupo y herramienta utilizada para el vídeo)</p>
+<p><br />El objetivo del vídeo es comunicar de forma clara y visual el trabajo realizado, combinando explicación, demostración práctica y una edición sencilla pero efectiva.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774371777849-mdkz1yjb9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para la realización del vídeo dedicaremos una sesión, la cual dividiremos en dos mitades.</p>\n<p>Durante la primera parte de la sesión (30 minutos), dispondréis de tiempo para preparar el contenido del vídeo siguiendo una estructura base. Podréis organizar las ideas, definir qué partes va a explicar cada integrante y decidir el enfoque del vídeo. Si lo consideráis necesario, también podréis proponer mejoras o cambios en la estructura. El objetivo es que tengáis claro qué vais a comunicar, manteniendo un tono natural y dinámico, evitando leer directamente o memorizar en exceso.</p>\n<p>Durante la segunda mitad (30 minutos), comenzaremos la grabación y edición del vídeo, utilizando herramientas accesibles que ya conocéis de otra etapa educativa, como OBS, CapCut o iMovie.</p>\n<p><strong>GUIÓN DEL VÍDEO</strong></p>\n<p><strong>1. Presentación</strong></p>\n<p>Presentación del grupo<br />Explicación breve del objetivo del vídeo (mostrar el trabajo realizado con sistemas Linux)</p>\n<p><br /><strong>2. Introducción al entorno</strong></p>\n<p>¿Qué distribución de Linux habéis utilizado?<br />¿Para qué sirve y en qué contexto se usa?</p>\n<p><strong>3. Proceso de trabajo</strong></p>\n<p>Explicación breve de la instalación del sistema<br />Configuraciones básicas realizadas (usuarios, permisos, red, etc.)<br />Herramientas o comandos más importantes utilizados</p>\n<p><strong>4. Demostración práctica</strong></p>\n<p>Mostrar en pantalla algunas acciones: uso de la terminal, gestión de archivos, ejecución de comandos, etc.<br />Explicar paso a paso lo que se está haciendo</p>\n<p><strong>5. Dificultades y soluciones</strong></p>\n<p>Problemas encontrados durante la instalación o uso del sistema<br />Cómo los resolvisteis</p>\n<p><strong>6. Conclusiones</strong></p>\n<p>Qué habéis aprendido sobre Linux<br />Qué os ha resultado más útil o interesante</p>\n<p><strong>7. Cierre</strong></p>\n<p>Despedida<br />Créditos (miembros del grupo y herramienta utilizada para el vídeo)</p>\n<p><br />El objetivo del vídeo es comunicar de forma clara y visual el trabajo realizado, combinando explicación, demostración práctica y una edición sencilla pero efectiva.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774372062483-0m9i4u49z</odePageId>
+  <odeParentPageId>6589119b-8585-4fc5-bc2d-968c0bdf7449</odeParentPageId>
+  <pageName>3. Cuando lo vamos a hacer? Temporalización</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Cuando lo vamos a hacer? Temporalización</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. Cuando lo vamos a hacer? Temporalización</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774372062483-0m9i4u49z</odePageId>
+      <odeBlockId>block-1774372074491-dmc35ey4p</odeBlockId>
+      <blockName>Temporalización</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774372062483-0m9i4u49z</odePageId>
+          <odeBlockId>block-1774372074491-dmc35ey4p</odeBlockId>
+          <odeIdeviceId>idevice-1774372074490-01qkxbi38</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Las sesiones planificadas se realizarán una vez que el alumnado regrese de la FFE tal como se describe a continuación:</p>
+<ul>
+<li><strong>Sesión 1:</strong> 4 de Mayo </li>
+<li><strong>Sesión 2:</strong> 6 de Mayo</li>
+<li><strong>Sesión 3: </strong> 11 de Mayo</li>
+<li><strong>Sesión 4:</strong> 13 de Mayo</li>
+<li><strong>Sesión 5:</strong> 18 de Mayo</li>
+<li><strong>Sesión 6</strong>: 20 de Mayo</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774372074490-01qkxbi38","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Las sesiones planificadas se realizarán una vez que el alumnado regrese de la FFE tal como se describe a continuación:</p>\n<ul>\n<li><strong>Sesión 1:</strong> 4 de Mayo </li>\n<li><strong>Sesión 2:</strong> 6 de Mayo</li>\n<li><strong>Sesión 3: </strong> 11 de Mayo</li>\n<li><strong>Sesión 4:</strong> 13 de Mayo</li>\n<li><strong>Sesión 5:</strong> 18 de Mayo</li>\n<li><strong>Sesión 6</strong>: 20 de Mayo</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774372294528-vho5xrq1y</odePageId>
+  <odeParentPageId>6589119b-8585-4fc5-bc2d-968c0bdf7449</odeParentPageId>
+  <pageName>4. Que vamos a evaluar?</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Que vamos a evaluar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Que vamos a evaluar?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774372294528-vho5xrq1y</odePageId>
+      <odeBlockId>block-1774372300152-37qrdwioi</odeBlockId>
+      <blockName>Lista de cotejo para el podcast</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774372294528-vho5xrq1y</odePageId>
+          <odeBlockId>block-1774372300152-37qrdwioi</odeBlockId>
+          <odeIdeviceId>idevice-1774372300151-htr92iy21</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La siguiente <strong>lista de cotejo</strong> será usada para evaluar la participación en el vídeo, tomando como base los siguientes criterios de evaluación asociados al RA4 (Gestiona sistemas operativos utilizando comandos y herramientas gráficas y evaluando las necesidades del sistema) del módulo de Sistemas Informáticos.</p>
+<p>a) Se han identificado los conceptos fundamentales de los sistemas operativos.<br />f) Se han utilizado comandos para la instalación del sistema operativo.<br />g) Se han identificado y aplicado comandos para la gestión del sistema operativo.</p>
+<p><strong>Detalle de la lista de cotejo</strong></p>
+<ul>
+<li>Durante la participación en el vídeo, el alumno demuestra conocer los fundamentos de los sistemas operativos y su funcionamiento en entornos Linux. (R4.a)</li>
+<li>Durante la participación en el vídeo, el alumno explica el proceso de instalación del sistema operativo y justifica las decisiones tomadas (distribución, particionado, etc.). (R4.f)</li>
+<li>Durante la participación en el vídeo, el alumno muestra y explica el uso de comandos para la gestión del sistema (usuarios, permisos, archivos, procesos, etc.). (R4.g)</li>
+</ul>
+<p>La actividad se calificará sobre 3 puntos, siendo 1 el valor de cada ítem superado.<br /> <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774372300151-htr92iy21","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La siguiente <strong>lista de cotejo</strong> será usada para evaluar la participación en el vídeo, tomando como base los siguientes criterios de evaluación asociados al RA4 (Gestiona sistemas operativos utilizando comandos y herramientas gráficas y evaluando las necesidades del sistema) del módulo de Sistemas Informáticos.</p>\n<p>a) Se han identificado los conceptos fundamentales de los sistemas operativos.<br />f) Se han utilizado comandos para la instalación del sistema operativo.<br />g) Se han identificado y aplicado comandos para la gestión del sistema operativo.</p>\n<p><strong>Detalle de la lista de cotejo</strong></p>\n<ul>\n<li>Durante la participación en el vídeo, el alumno demuestra conocer los fundamentos de los sistemas operativos y su funcionamiento en entornos Linux. (R4.a)</li>\n<li>Durante la participación en el vídeo, el alumno explica el proceso de instalación del sistema operativo y justifica las decisiones tomadas (distribución, particionado, etc.). (R4.f)</li>\n<li>Durante la participación en el vídeo, el alumno muestra y explica el uso de comandos para la gestión del sistema (usuarios, permisos, archivos, procesos, etc.). (R4.g)</li>\n</ul>\n<p>La actividad se calificará sobre 3 puntos, siendo 1 el valor de cada ítem superado.<br /> <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774372294528-vho5xrq1y</odePageId>
+      <odeBlockId>block-1774372842674-44pw6g53h</odeBlockId>
+      <blockName>Lista de cotejo para el video</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774372294528-vho5xrq1y</odePageId>
+          <odeBlockId>block-1774372842674-44pw6g53h</odeBlockId>
+          <odeIdeviceId>idevice-1774372842669-oz25qkn2v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>De la misma manera se crea una lista de cotejo para la actividad del vídeo<br />Criterios de evaluación (RA4):</p>
+<p><br />a) Se han identificado los conceptos fundamentales de los sistemas operativos.<br />f) Se han utilizado comandos para la instalación del sistema operativo.<br />g) Se han identificado y aplicado comandos para la gestión del sistema operativo.<br /></p>
+<p> <br /><strong>Ítems de evaluación</strong><br /><strong>Presentación clara del objetivo del vídeo</strong><br />El alumno introduce adecuadamente el contenido, explicando qué se va a mostrar sobre el sistema Linux.<br /><strong>Explicación del entorno Linux utilizado</strong><br />Se identifica correctamente la distribución utilizada y su finalidad dentro del módulo.<br /><strong>Demostración del proceso de instalación o configuración</strong><br />El alumno explica de forma clara los pasos seguidos (instalación, usuarios, red, etc.).<br /><strong>Uso correcto de comandos Linux</strong><br />Se muestran comandos relevantes y se explica su funcionamiento (gestión de archivos, permisos, procesos…).<br /><strong>Demostración práctica en el sistema</strong><br />El vídeo incluye ejemplos reales (terminal o entorno gráfico) donde se aplican los conceptos explicados.<br /><strong>Resolución de problemas o dificultades</strong><br />Se mencionan errores o dificultades encontradas y cómo se han solucionado.<br /><strong>Claridad y calidad de la explicación</strong><br />El contenido se presenta de forma comprensible, ordenada y con un lenguaje técnico adecuado.<br /><strong>Calidad técnica del vídeo</strong><br />Imagen, sonido y edición son adecuados para entender el contenido (uso correcto de herramientas como OBS, CapCut, iMovie, etc.).<br /><strong>Conclusión y reflexión final</strong><br />El alumno resume lo aprendido y aporta una valoración del trabajo realizado.<br /></p>
+<p>La actividad se calificará sobre 10 puntos, asignando 1 punto por cada ítem superado</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774372842669-oz25qkn2v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>De la misma manera se crea una lista de cotejo para la actividad del vídeo<br />Criterios de evaluación (RA4):</p>\n<p><br />a) Se han identificado los conceptos fundamentales de los sistemas operativos.<br />f) Se han utilizado comandos para la instalación del sistema operativo.<br />g) Se han identificado y aplicado comandos para la gestión del sistema operativo.<br /></p>\n<p> <br /><strong>Ítems de evaluación</strong><br /><strong>Presentación clara del objetivo del vídeo</strong><br />El alumno introduce adecuadamente el contenido, explicando qué se va a mostrar sobre el sistema Linux.<br /><strong>Explicación del entorno Linux utilizado</strong><br />Se identifica correctamente la distribución utilizada y su finalidad dentro del módulo.<br /><strong>Demostración del proceso de instalación o configuración</strong><br />El alumno explica de forma clara los pasos seguidos (instalación, usuarios, red, etc.).<br /><strong>Uso correcto de comandos Linux</strong><br />Se muestran comandos relevantes y se explica su funcionamiento (gestión de archivos, permisos, procesos…).<br /><strong>Demostración práctica en el sistema</strong><br />El vídeo incluye ejemplos reales (terminal o entorno gráfico) donde se aplican los conceptos explicados.<br /><strong>Resolución de problemas o dificultades</strong><br />Se mencionan errores o dificultades encontradas y cómo se han solucionado.<br /><strong>Claridad y calidad de la explicación</strong><br />El contenido se presenta de forma comprensible, ordenada y con un lenguaje técnico adecuado.<br /><strong>Calidad técnica del vídeo</strong><br />Imagen, sonido y edición son adecuados para entender el contenido (uso correcto de herramientas como OBS, CapCut, iMovie, etc.).<br /><strong>Conclusión y reflexión final</strong><br />El alumno resume lo aprendido y aporta una valoración del trabajo realizado.<br /></p>\n<p>La actividad se calificará sobre 10 puntos, asignando 1 punto por cada ítem superado</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774372294528-vho5xrq1y</odePageId>
+      <odeBlockId>block-1774373019378-jxi46yrdw</odeBlockId>
+      <blockName>Lista de cotejo: Infografía</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774372294528-vho5xrq1y</odePageId>
+          <odeBlockId>block-1774373019378-jxi46yrdw</odeBlockId>
+          <odeIdeviceId>idevice-1774373019376-67gx9gcyr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La siguiente lista de cotejo será usada para evaluar la infografía, tomando como base los siguientes criterios de evaluación asociados al RA4 (Gestiona sistemas operativos utilizando comandos y herramientas gráficas y evaluando las necesidades del sistema) del módulo de Sistemas Informáticos.</p>
+<p>a) Se han identificado los conceptos fundamentales de los sistemas operativos.<br />f) Se han utilizado comandos para la instalación del sistema operativo.<br />g) Se han identificado y aplicado comandos para la gestión del sistema operativo.<br /><br /></p>
+<p>Detalle de la lista de cotejo </p>
+<ul>
+<li>La propuesta de inclusión en la infografía incluye elementos relacionados con los conceptos básicos de Linux.(R1.a)</li>
+<li>La propuesta de inclusión en la infografía incluye diseños originales Linux así como todos los elementos relacionados. (R1.d)</li>
+<li>La propuesta de inclusión en la infografía incluye comandos básicos y avanzados de cara la administración de Linux. (R1.e)</li>
+</ul>
+<p><br />La actividad se calificará sobre 3 puntos, siendo 1 el valor de cada ítem superado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774373019376-67gx9gcyr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La siguiente lista de cotejo será usada para evaluar la infografía, tomando como base los siguientes criterios de evaluación asociados al RA4 (Gestiona sistemas operativos utilizando comandos y herramientas gráficas y evaluando las necesidades del sistema) del módulo de Sistemas Informáticos.</p>\n<p>a) Se han identificado los conceptos fundamentales de los sistemas operativos.<br />f) Se han utilizado comandos para la instalación del sistema operativo.<br />g) Se han identificado y aplicado comandos para la gestión del sistema operativo.<br /><br /></p>\n<p>Detalle de la lista de cotejo </p>\n<ul>\n<li>La propuesta de inclusión en la infografía incluye elementos relacionados con los conceptos básicos de Linux.(R1.a)</li>\n<li>La propuesta de inclusión en la infografía incluye diseños originales Linux así como todos los elementos relacionados. (R1.d)</li>\n<li>La propuesta de inclusión en la infografía incluye comandos básicos y avanzados de cara la administración de Linux. (R1.e)</li>\n</ul>\n<p><br />La actividad se calificará sobre 3 puntos, siendo 1 el valor de cada ítem superado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774373237170-zrks2lwb4</odePageId>
+  <odeParentPageId>6589119b-8585-4fc5-bc2d-968c0bdf7449</odeParentPageId>
+  <pageName>5. Librería de recursos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Librería de recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Librería de recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774373237170-zrks2lwb4</odePageId>
+      <odeBlockId>block-1774373248442-y5v7o7cz0</odeBlockId>
+      <blockName>Recursos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774373237170-zrks2lwb4</odePageId>
+          <odeBlockId>block-1774373248442-y5v7o7cz0</odeBlockId>
+          <odeIdeviceId>idevice-1774373248440-9e7lhulkh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Pikachu linux.jpg" title="Pikachu Busca" width="1184" height="664" alt="Pikachu Lee" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774373248440-9e7lhulkh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Pikachu linux.jpg\" title=\"Pikachu Busca\" width=\"1184\" height=\"664\" alt=\"Pikachu Lee\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774373237170-zrks2lwb4</odePageId>
+      <odeBlockId>block-1774373317171-p8qy3qonz</odeBlockId>
+      <blockName>Materiales de apoyo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774373237170-zrks2lwb4</odePageId>
+          <odeBlockId>block-1774373317171-p8qy3qonz</odeBlockId>
+          <odeIdeviceId>idevice-1774373317170-vsvzh2ufj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Canva<br />https://www.canva.com/</p>
+<p>Krita<br />https://krita.org/es/</p>
+<p>Obs<br />https://obsproject.com/<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774373317170-vsvzh2ufj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Canva<br />https://www.canva.com/</p>\n<p>Krita<br />https://krita.org/es/</p>\n<p>Obs<br />https://obsproject.com/<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-1774373237170-zrks2lwb4</odePageId>
+          <odeBlockId>block-1774373317171-p8qy3qonz</odeBlockId>
+          <odeIdeviceId>idevice-1774373432617-yl1v58hpx</odeIdeviceId>
+          <odeIdeviceTypeName>az-quiz-game</odeIdeviceTypeName>
+          <htmlView><![CDATA[]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774373237170-zrks2lwb4</odePageId>
+      <odeBlockId>block-1774373526414-4ksw2egmg</odeBlockId>
+      <blockName>El Rosco de Linux</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774373237170-zrks2lwb4</odePageId>
+          <odeBlockId>block-1774373526414-4ksw2egmg</odeBlockId>
+          <odeIdeviceId>idevice-1774373526413-l9nxep06t</odeIdeviceId>
+          <odeIdeviceTypeName>az-quiz-game</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rosco-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1774373526413-l9nxep06t" data-evaluationb="false" data-evaluationid="9648baf6-e740-4202-a496-3876e2216e8e"></div><div class="rosco-version js-hidden">2</div><div class="rosco-instructions"><p>Observa las letras, identifica y rellena las palabras que faltan.</p></div><div class="rosco-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C0%FD%E1%F1%FD%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%DD%F0%E1%F7%E0%E4%F3%B2%FE%F3%E1%B2%FE%F7%E6%E0%F3%E1%BE%B2%FB%F6%F7%FC%E6%FB%F4%FB%F1%F3%B2%EB%B2%E0%F7%FE%FE%F7%FC%F3%B2%FE%F3%E1%B2%E2%F3%FE%F3%F0%E0%F3%E1%B2%E3%E7%F7%B2%F4%F3%FE%E6%F3%FC%BC%AE%BD%E2%AC%B0%BE%B0%E6%FB%FF%F7%C1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A1%BE%B0%F6%E7%E0%F3%E6%FB%FD%FC%D5%F3%FF%F7%B0%A8%A0%A6%A2%BE%B0%FC%E7%FF%F0%F7%E0%C6%E7%E0%FC%E1%B0%A8%A3%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E5%FD%E0%F6%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D3%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%F3%E2%E6%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%FD%FF%F3%FC%F6%FD%B2%F6%F7%B2%DE%FB%FC%E7%EA%B2%E3%E7%F7%B2%E2%F7%E0%FF%FB%E6%F7%B2%F5%F7%E1%E6%FB%FD%FC%F3%E0%B2%E2%F3%E3%E7%F7%E6%F7%E1%B2%F7%FC%B2%F6%FB%E1%E6%E0%FB%F0%E7%F1%FB%FD%FC%F7%E1%B2%F0%F3%E1%F3%F6%F3%E1%B2%F7%FC%B2%D6%F7%F0%FB%F3%FC%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D0%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D1%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%F1%FA%FF%FD%F6%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%FD%FF%F3%FC%F6%FD%B2%E3%E7%F7%B2%E2%F7%E0%FF%FB%E6%F7%B2%F1%F3%FF%F0%FB%F3%E0%B2%FE%FD%E1%B2%E2%F7%E0%FF%FB%E1%FD%E1%B2%F6%F7%B2%F3%E0%F1%FA%FB%E4%FD%E1%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D6%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%D6%F7%F0%FB%F3%FC%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D6%FB%E1%E6%E0%FB%F0%E7%F1%FBa%FC%B2%F6%F7%B2%DE%FB%FC%E7%EA%B2%FF%E7%EB%B2%E7%E6%FB%FE%FB%E8%F3%F6%F3%B2%F7%FC%B2%E1%F7%E0%E4%FB%F6%FD%E0%F7%E1%B2%EB%B2%F7%F6%E7%F1%F3%F1%FBa%FC%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D7%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%F7%F1%FA%FD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%FD%FF%F3%FC%F6%FD%B2%E3%E7%F7%B2%FF%E7%F7%E1%E6%E0%F3%B2%E6%F7%EA%E6%FD%B2%E2%FD%E0%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F7%FC%B2%FE%F3%B2%E6%F7%E0%FF%FB%FC%F3%FE%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D4%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D5%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%F5%E0%FD%E7%E2%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%FD%FC%F8%E7%FC%E6%FD%B2%F6%F7%B2%E7%E1%E7%F3%E0%FB%FD%E1%B2%F1%FD%FC%B2%E2%F7%E0%FF%FB%E1%FD%E1%B2%F1%FD%FF%E7%FC%F7%E1%B2%F7%FC%B2%F7%FE%B2%E1%FB%E1%E6%F7%FF%F3%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DA%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%FA%FD%FF%F7%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D6%FB%E0%F7%F1%E6%FD%E0%FB%FD%B2%E2%F7%E0%E1%FD%FC%F3%FE%B2%F6%F7%B2%E7%FC%B2%E7%E1%E7%F3%E0%FB%FD%B2%F7%FC%B2%DE%FB%FC%E7%EA%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DB%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D8%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%D9%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DE%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%FE%E1%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%FD%FF%F3%FC%F6%FD%B2%E3%E7%F7%B2%FE%FB%E1%E6%F3%B2%FE%FD%E1%B2%F3%E0%F1%FA%FB%E4%FD%E1%B2%F6%F7%B2%E7%FC%B2%F6%FB%E0%F7%F1%E6%FD%E0%FB%FD%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DF%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%FF%F9%F6%FB%E0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%FD%FF%F3%FC%F6%FD%B2%E3%E7%F7%B2%E2%F7%E0%FF%FB%E6%F7%B2%F1%E0%F7%F3%E0%B2%F6%FB%E0%F7%F1%E6%FD%E0%FB%FD%E1%B2%F7%FC%B2%DE%FB%FC%E7%EA%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DC%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0C%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%DD%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C2%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%E2%E1%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%FD%FF%F3%FC%F6%FD%B2%E3%E7%F7%B2%FF%E7%F7%E1%E6%E0%F3%B2%FE%FD%E1%B2%E2%E0%FD%F1%F7%E1%FD%E1%B2%F7%FC%B2%F7%F8%F7%F1%E7%F1%FBa%FC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C3%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C0%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%E0%FF%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%FD%FF%F3%FC%F6%FD%B2%E3%E7%F7%B2%E2%F7%E0%FF%FB%E6%F7%B2%F7%FE%FB%FF%FB%FC%F3%E0%B2%F3%E0%F1%FA%FB%E4%FD%E1%B2%FD%B2%F6%FB%E0%F7%F1%E6%FD%E0%FB%FD%E1%BC%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C1%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C6%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C7%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C4%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C5%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%CA%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%CB%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%BE%E9%B0%FE%F7%E6%E6%F7%E0%B0%A8%B0%C8%B0%BE%B0%E5%FD%E0%F6%B0%A8%B0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%FE%F7%E6%E6%F7%E0%E1%B0%A8%B0%D3%D0%D1%D6%D7%D4%D5%DA%DB%D8%D9%DE%DF%DCC%DD%C2%C3%C0%C1%C6%C7%C4%C5%CA%CB%C8%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A0%BE%B0%FF%FD%F6%F7%D0%FD%F3%E0%F6%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%AB%A4%A6%AA%F0%F3%F4%A4%BF%F7%A5%A6%A2%BF%A6%A0%A2%A0%BF%F3%A6%AB%A4%BF%A1%AA%A5%A4%F7%A0%A0%A3%A4%F7%AA%F7%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%A6%A1%A5%A1%A7%A0%A4%A6%A3%A1%BF%FE%AB%FC%EA%F7%E2%A2%A4%E6%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%F3%F6%EB%B0%A8%B0-%C2%E0%F7%E2%F3%E0%F3%F6%FD%AD%B0%BE%B0%FF%E1%F5%C1%E6%F3%E0%E6%D5%F3%FF%F7%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F7%FF%E2%F7%E8%F3%E0%B0%BE%B0%FF%E1%F5%DA%F3%E2%E2%F7%FC%B0%A8%B0%C2%F3%E1%F3%E0%B0%BE%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%C1%E7%F0%FF%FB%E6%B0%A8%B0%D7%FC%E4%FB%F3%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B03%D4%FB%FC%B2%F6%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B3%B0%BE%B0%FF%E1%F5%DC%F7%E5%C5%FD%E0%F6%B0%A8%B0%C2%F3%FE%F3%F0%E0%F3%B2%FC%E7%F7%E4%F3%B0%BE%B0%FF%E1%F5%C1%E6%F3%E0%E6%C5%FB%E6%FA%B0%A8%B0%D7%FF%E2%FB%F7%E8%F3%B2%E2%FD%E0%B2%B7%A3%B0%BE%B0%FF%E1%F5%D1%FD%FC%E6%F3%FB%FC%E6%B0%A8%B0%D1%FD%FC%E6%FB%F7%FC%F7%B2%FE%F3%B2%FE%F7%E6%E0%F3%B2%B7%A3%B0%BE%B0%FF%E1%F5%C2%F3%E1%E1%B0%A8%B0%C2%F3%E1%F3%E0%B2%F3%B2%FE%F3%B2%E1%FB%F5%E7%FB%F7%FC%E6%F7%B2%E2%F3%FE%F3%F0%E0%F3%B0%BE%B0%FF%E1%F5%DB%FC%F6%FB%F1%F3%E6%F7%C5%FD%E0%F6%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%E7%FC%F3%B2%E2%F3%FE%F3%F0%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%DC%F7%E5%D5%F3%FF%F7%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F7%FF%E2%F7%E8%F3%E0%B2%FD%E6%E0%F3%B2%E2%F3%E0%E6%FB%F6%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DA%F3%E1%B0%A8%B0%C6%FB%F7%FC%F7%B2%B7%A3%B2%F3%F1%FB%F7%E0%E6%FD%E1%B2%EB%B2%B7%A0%B2%F4%F3%FE%FE%FD%E1%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%D3%F5%F3%FB%FC%B0%A8%B0%D8%E7%F5%F3%E0%B2%FD%E6%E0%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%C0%F7%E3%E7%FB%E0%F7%F6%D3%F1%F1%F7%E1%E1%D9%F7%EB%B0%A8%B0%D7%E1%B2%FC%F7%F1%F7%E1%F3%E0%FB%FD%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%DE%FD%FD%F9%FB%FC%F5%B0%A8%B0%DE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B2%E3%E7%F7%B2%F7%E1%E6%F3%F0%F3%B2%F0%E7%E1%F1%F3%FC%F6%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%DD%FC%F7%C0%FD%E7%FC%F6%B0%A8%B0%C7%FC%F3%B2%E4%E7%F7%FE%E6%F3%B0%BE%B0%FF%E1%F5%C6%FD%E5%C0%FD%E7%FC%F6%E1%B0%A8%B0%D6%FD%E1%B2%E4%E7%F7%FE%E6%F3%E1%B0%BE%B0%FF%E1%F5%DB%FF%F3%F5%F7%B0%A8%B0%DB%FF%F3%F5%F7%FC%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%C1%FB%FC%B2%FB%FF%F3%F5%F7%FC%B0%BE%B0%FF%E1%F5%C5%E0%FD%E6%F7%B0%A8%B0%D7%E1%F1%E0%FB%F0%F7%B2%FE%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%F1%FD%E0%E0%F7%F1%E6%F3%B2%EB%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C0%F7%E1%E2%FD%FC%F6%F7%E0%BC%B2%C1%FB%B2%F6%E7%F6%F3%E1%BE%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C1%F7%F5%E7%FB%E0%BC%B0%BE%B0%FF%E1%F5%DC%FD%E6%DC%F7%E6%E5%FD%E0%F9%B0%A8%B0%D3%B2%F7%E1%E6%F7%B2%F8%E7%F7%F5%FD%B2%E1%FD%FE%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%F1%FD%FC%B2%F1%FD%FC%F7%EA%FBa%FC%B2%F3%B2%FB%FC%E6%F7%E0%FC%F7%E6%BC%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B2%F3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%C0%FD%E7%FE%F7%E6%E6%F7%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%B2%F7%FE%B2%E0%FD%E1%F1%FD%B2%F6%F7%B2%E2%F3%FE%F3%F0%E0%F3%E1%B0%BE%B0%FF%E1%F5%DA%FB%F6%F7%C0%FD%E7%FE%F7%E6%E6%F7%B0%A8%B0%DD%F1%E7%FE%E6%F3%E0%B2%F7%FE%B2%E0%FD%E1%F1%FD%B2%F6%F7%B2%E2%F3%FE%F3%F0%E0%F3%E1%B0%BE%B0%FF%E1%F5%C3%E7%F7%E1%E6%FB%FD%FC%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%B0%BE%B0%FF%E1%F5%D3%FC%E1%E5%F7%E0%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DF%FD%E4%F7%DD%FC%F7%B0%A8%B0%C2%F3%E1%F3%E0%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%D1%FD%E0%E0%F7%F1%E6%B0%A8%B0%D1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%DB%FC%F1%FD%E0%E0%F7%F1%E6%B0%A8%B0%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%C5%FA%FB%E6%F7%D0%FD%F3%E0%F6%B0%A8%B0%C2%FB%E8%F3%E0%E0%F3%B2%F6%FB%F5%FB%E6%F3%FE%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C0%FD%E1%F1%FD%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%C5%FD%E0%F6%E1%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%B2%FE%F3%E1%B2%E1%FD%FE%E7%F1%FB%FD%FC%F7%E1%B0%BE%B0%FF%E1%F5%D3%FE%FE%B0%A8%B0%C6%FD%F6%F3%E1%B0%BE%B0%FF%E1%F5%C7%FC%F3%FC%E1%E5%F7%E0%F7%F6%B0%A8%B0%C1%FB%FC%B2%F1%FD%FC%E6%F7%E1%E6%F3%E0%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%EF%EF</div><a href="#" class="js-hidden rosco-LinkImages">0</a><a href="#" class="js-hidden rosco-LinkImages">1</a><a href="#" class="js-hidden rosco-LinkImages">2</a><a href="#" class="js-hidden rosco-LinkImages">3</a><a href="#" class="js-hidden rosco-LinkImages">4</a><a href="#" class="js-hidden rosco-LinkImages">5</a><a href="#" class="js-hidden rosco-LinkImages">6</a><a href="#" class="js-hidden rosco-LinkImages">7</a><a href="#" class="js-hidden rosco-LinkImages">8</a><a href="#" class="js-hidden rosco-LinkImages">9</a><a href="#" class="js-hidden rosco-LinkImages">10</a><a href="#" class="js-hidden rosco-LinkImages">11</a><a href="#" class="js-hidden rosco-LinkImages">12</a><a href="#" class="js-hidden rosco-LinkImages">13</a><a href="#" class="js-hidden rosco-LinkImages">14</a><a href="#" class="js-hidden rosco-LinkImages">15</a><a href="#" class="js-hidden rosco-LinkImages">16</a><a href="#" class="js-hidden rosco-LinkImages">17</a><a href="#" class="js-hidden rosco-LinkImages">18</a><a href="#" class="js-hidden rosco-LinkImages">19</a><a href="#" class="js-hidden rosco-LinkImages">20</a><a href="#" class="js-hidden rosco-LinkImages">21</a><a href="#" class="js-hidden rosco-LinkImages">22</a><a href="#" class="js-hidden rosco-LinkImages">23</a><a href="#" class="js-hidden rosco-LinkImages">24</a><a href="#" class="js-hidden rosco-LinkImages">25</a><a href="#" class="js-hidden rosco-LinkImages">26</a><a href="#" class="js-hidden rosco-LinkAudios">0</a><a href="#" class="js-hidden rosco-LinkAudios">1</a><a href="#" class="js-hidden rosco-LinkAudios">2</a><a href="#" class="js-hidden rosco-LinkAudios">3</a><a href="#" class="js-hidden rosco-LinkAudios">4</a><a href="#" class="js-hidden rosco-LinkAudios">5</a><a href="#" class="js-hidden rosco-LinkAudios">6</a><a href="#" class="js-hidden rosco-LinkAudios">7</a><a href="#" class="js-hidden rosco-LinkAudios">8</a><a href="#" class="js-hidden rosco-LinkAudios">9</a><a href="#" class="js-hidden rosco-LinkAudios">10</a><a href="#" class="js-hidden rosco-LinkAudios">11</a><a href="#" class="js-hidden rosco-LinkAudios">12</a><a href="#" class="js-hidden rosco-LinkAudios">13</a><a href="#" class="js-hidden rosco-LinkAudios">14</a><a href="#" class="js-hidden rosco-LinkAudios">15</a><a href="#" class="js-hidden rosco-LinkAudios">16</a><a href="#" class="js-hidden rosco-LinkAudios">17</a><a href="#" class="js-hidden rosco-LinkAudios">18</a><a href="#" class="js-hidden rosco-LinkAudios">19</a><a href="#" class="js-hidden rosco-LinkAudios">20</a><a href="#" class="js-hidden rosco-LinkAudios">21</a><a href="#" class="js-hidden rosco-LinkAudios">22</a><a href="#" class="js-hidden rosco-LinkAudios">23</a><a href="#" class="js-hidden rosco-LinkAudios">24</a><a href="#" class="js-hidden rosco-LinkAudios">25</a><a href="#" class="js-hidden rosco-LinkAudios">26</a><div class="rosco-bns js-hidden">Su navegador no es compatible con esta herramienta.</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1774373237170-zrks2lwb4</odePageId>
+      <odeBlockId>block-1774373748505-rzh3a4nkk</odeBlockId>
+      <blockName>Diccionario de términos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774373237170-zrks2lwb4</odePageId>
+          <odeBlockId>block-1774373748505-rzh3a4nkk</odeBlockId>
+          <odeIdeviceId>idevice-1774373748504-bsn5r28ma</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Infografía</strong>: Representación visual de información o datos complejos, combinando imágenes, gráficos y texto breve para facilitar su comprensión rápida.</p>
+<p><strong>Podcast</strong>: Medio digital en formato de audio (o video) que ofrece contenido temático en episodios, permitiendo escuchar debates, entrevistas o narrativas bajo demanda.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774373748504-bsn5r28ma","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Infografía</strong>: Representación visual de información o datos complejos, combinando imágenes, gráficos y texto breve para facilitar su comprensión rápida.</p>\n<p><strong>Podcast</strong>: Medio digital en formato de audio (o video) que ofrece contenido temático en episodios, permitiendo escuchar debates, entrevistas o narrativas bajo demanda.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774373791523-zzlzcji7r</odePageId>
+  <odeParentPageId>6589119b-8585-4fc5-bc2d-968c0bdf7449</odeParentPageId>
+  <pageName>Atribución y descarga</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774373791523-zzlzcji7r</odePageId>
+      <odeBlockId>block-1774373806832-vsn71n6tk</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774373791523-zzlzcji7r</odePageId>
+          <odeBlockId>block-1774373806832-vsn71n6tk</odeBlockId>
+          <odeIdeviceId>idevice-1774373806831-9mcvth2m2</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">SdA propuesta para el Alumnado</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">SdA para el alumnado
+</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Ignacio Javier Fernández Caamaño</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
